@@ -1,14 +1,12 @@
 from pyspark.sql import SparkSession
 
-def get_spark_session(env):
-
+def get_spark_session(app_name="SBDL_Project"):
     spark = SparkSession.builder \
-        .appName("SBDL_Project") \
+        .appName(app_name) \
         .master("local[*]") \
-        .config(
-            "spark.jars.packages",
-            "org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.0"
-        ) \
+        .config("spark.driver.host", "localhost") \
+        .config("spark.driver.bindAddress", "127.0.0.1") \
+        .config("spark.sql.shuffle.partitions", "1") \
         .getOrCreate()
-
+    
     return spark

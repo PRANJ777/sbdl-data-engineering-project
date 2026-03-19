@@ -21,3 +21,5 @@ def get_config(env):
         raise Exception(f"Environment {env} not found in sbdl.conf")
 
     return dict(config[env])
+
+   

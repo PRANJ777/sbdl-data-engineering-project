@@ -1,0 +1,258 @@
+[
+    {
+        "contractIdentifier": "A1",
+        "contractStartDateTime": "2020-01-01",
+        "contractTitle": [
+            {
+                "operation": "INSERT",
+                "newValue": "Acosta Inc"
+            },
+            {
+                "operation": "INSERT",
+                "newValue": "David Walker"
+            }
+        ],
+        "party": [
+            {
+                "partyIdentifier": "P1",
+                "partyRelationshipType": "OWNER",
+                "partyRelationStartDateTime": "2023-01-01",
+                "partyAddress": {
+                    "addressLine1": "123 Street",
+                    "addressLine2": {
+                        "operation": "INSERT"
+                    },
+                    "city": "New York",
+                    "state": "NY",
+                    "country": "USA"
+                }
+            },
+            {
+                "partyIdentifier": "P2",
+                "partyRelationshipType": "AUTHORIZED",
+                "partyRelationStartDateTime": "2023-01-01",
+                "partyAddress": {
+                    "addressLine1": "456 Avenue",
+                    "addressLine2": {
+                        "operation": "INSERT"
+                    },
+                    "city": "Chicago",
+                    "state": "IL",
+                    "country": "USA"
+                }
+            }
+        ]
+    },
+    {
+        "contractIdentifier": "A2",
+        "contractStartDateTime": "2021-05-10",
+        "contractTitle": [
+            {
+                "operation": "INSERT",
+                "newValue": "Global Corp"
+            },
+            {
+                "operation": "INSERT"
+            }
+        ],
+        "party": [
+            {
+                "partyIdentifier": "P3",
+                "partyRelationshipType": "OWNER",
+                "partyRelationStartDateTime": "2023-01-01",
+                "partyAddress": {
+                    "addressLine1": "789 Road",
+                    "addressLine2": {
+                        "operation": "INSERT"
+                    },
+                    "city": "London",
+                    "state": {
+                        "operation": "INSERT"
+                    },
+                    "country": "UK"
+                }
+            }
+        ]
+    },
+    {
+        "contractIdentifier": "A3",
+        "contractStartDateTime": "2019-03-15",
+        "contractTitle": [
+            {
+                "operation": "INSERT",
+                "newValue": "Test Company"
+            },
+            {
+                "operation": "INSERT",
+                "newValue": "John Doe"
+            }
+        ],
+        "party": []
+    },
+    {
+        "contractIdentifier": "A4",
+        "contractStartDateTime": "2022-07-20",
+        "contractTitle": [
+            {
+                "operation": "INSERT",
+                "newValue": "Alpha Ltd"
+            },
+            {
+                "operation": "INSERT"
+            }
+        ],
+        "party": [
+            {
+                "partyIdentifier": "P4",
+                "partyRelationshipType": "OWNER",
+                "partyRelationStartDateTime": "2023-01-01",
+                "partyAddress": {
+                    "addressLine1": "10 Downing St",
+                    "addressLine2": {
+                        "operation": "INSERT"
+                    },
+                    "city": "London",
+                    "state": {
+                        "operation": "INSERT"
+                    },
+                    "country": "UK"
+                }
+            }
+        ]
+    },
+    {
+        "contractIdentifier": "A5",
+        "contractStartDateTime": "2023-01-01",
+        "contractTitle": [
+            {
+                "operation": "INSERT",
+                "newValue": "Beta LLC"
+            },
+            {
+                "operation": "INSERT",
+                "newValue": "Jane Smith"
+            }
+        ],
+        "party": [
+            {
+                "partyIdentifier": "P5",
+                "partyRelationshipType": "OWNER",
+                "partyRelationStartDateTime": "2023-01-01",
+                "partyAddress": {
+                    "addressLine1": "Main Street",
+                    "addressLine2": {
+                        "operation": "INSERT"
+                    },
+                    "city": "Berlin",
+                    "state": {
+                        "operation": "INSERT"
+                    },
+                    "country": "Germany"
+                }
+            }
+        ]
+    },
+    {
+        "contractIdentifier": "A6",
+        "contractStartDateTime": "2023-02-01",
+        "contractTitle": [
+            {
+                "operation": "INSERT",
+                "newValue": "Gamma Inc"
+            },
+            {
+                "operation": "INSERT"
+            }
+        ],
+        "party": [
+            {
+                "partyIdentifier": "P6",
+                "partyRelationshipType": "OWNER",
+                "partyRelationStartDateTime": "2023-02-01",
+                "partyAddress": {
+                    "addressLine1": "Park Ave",
+                    "addressLine2": {
+                        "operation": "INSERT"
+                    },
+                    "city": "Boston",
+                    "state": "MA",
+                    "country": "USA"
+                }
+            }
+        ]
+    },
+    {
+        "contractIdentifier": "A7",
+        "contractStartDateTime": "2023-02-05",
+        "contractTitle": [
+            {
+                "operation": "INSERT",
+                "newValue": "Delta Ltd"
+            },
+            {
+                "operation": "INSERT"
+            }
+        ],
+        "party": [
+            {
+                "partyIdentifier": "P7",
+                "partyRelationshipType": "OWNER",
+                "partyRelationStartDateTime": "2023-02-01",
+                "partyAddress": {
+                    "addressLine1": "5th Ave",
+                    "addressLine2": {
+                        "operation": "INSERT"
+                    },
+                    "city": "New York",
+                    "state": "NY",
+                    "country": "USA"
+                }
+            }
+        ]
+    },
+    {
+        "contractIdentifier": "A8",
+        "contractStartDateTime": "2023-02-10",
+        "contractTitle": [
+            {
+                "operation": "INSERT",
+                "newValue": "Epsilon Co"
+            },
+            {
+                "operation": "INSERT"
+            }
+        ],
+        "party": []
+    },
+    {
+        "contractIdentifier": "A9",
+        "contractStartDateTime": "2023-02-15",
+        "contractTitle": [
+            {
+                "operation": "INSERT",
+                "newValue": "Zeta LLC"
+            },
+            {
+                "operation": "INSERT"
+            }
+        ],
+        "party": [
+            {
+                "partyIdentifier": "P8",
+                "partyRelationshipType": "OWNER",
+                "partyRelationStartDateTime": "2023-02-01",
+                "partyAddress": {
+                    "addressLine1": "Central Str",
+                    "addressLine2": {
+                        "operation": "INSERT"
+                    },
+                    "city": "Munich",
+                    "state": {
+                        "operation": "INSERT"
+                    },
+                    "country": "Germany"
+                }
+            }
+        ]
+    }
+]
